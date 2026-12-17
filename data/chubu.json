@@ -1,0 +1,199 @@
+{
+ "region": "chubu",
+ "label": "中部",
+ "kind": "prefecture",
+ "items": [
+  {
+   "id": "aichi",
+   "name": "愛知県",
+   "aliases": [
+    "愛知",
+    "Aichi"
+   ],
+   "capital": "名古屋市",
+   "hints": [
+    "中部地方の中央に位置する",
+    "自動車など製造業が盛ん",
+    "三河湾や伊勢湾に面する",
+    "犬山城や熱田神宮がある",
+    "県庁所在地は名古屋市"
+   ],
+   "neighbors": [
+    "shizuoka",
+    "nagano",
+    "gifu"
+   ]
+  },
+  {
+   "id": "yamanashi",
+   "name": "山梨県",
+   "aliases": [
+    "山梨",
+    "Yamanashi"
+   ],
+   "capital": "甲府市",
+   "hints": [
+    "内陸に位置し四方を山に囲まれる",
+    "果樹栽培が盛んな盆地がある",
+    "富士山に面する県の一つ",
+    "武田氏ゆかりの史跡が多い",
+    "県庁所在地は甲府市"
+   ],
+   "neighbors": [
+    "shizuoka",
+    "nagano"
+   ]
+  },
+  {
+   "id": "shizuoka",
+   "name": "静岡県",
+   "aliases": [
+    "静岡",
+    "Shizuoka"
+   ],
+   "capital": "静岡市",
+   "hints": [
+    "本州の太平洋側に面する",
+    "温暖な気候で茶の栽培が盛ん",
+    "東西に長く地形の変化が大きい",
+    "富士山や伊豆半島がある",
+    "県庁所在地は静岡市"
+   ],
+   "neighbors": [
+    "aichi",
+    "yamanashi",
+    "nagano"
+   ]
+  },
+  {
+   "id": "gifu",
+   "name": "岐阜県",
+   "aliases": [
+    "岐阜",
+    "Gifu"
+   ],
+   "capital": "岐阜市",
+   "hints": [
+    "内陸に位置し山間部が多い",
+    "清流や渓谷などの自然が豊か",
+    "北部の飛騨と南部の美濃に分かれる",
+    "白川郷や関市の刃物が知られる",
+    "県庁所在地は岐阜市"
+   ],
+   "neighbors": [
+    "aichi",
+    "nagano",
+    "toyama",
+    "ishikawa",
+    "fukui"
+   ]
+  },
+  {
+   "id": "nagano",
+   "name": "長野県",
+   "aliases": [
+    "長野",
+    "Nagano"
+   ],
+   "capital": "長野市",
+   "hints": [
+    "海のない内陸県で標高が高い",
+    "高原や山岳が多く避暑地も多い",
+    "八つの県と接する内陸の要衝",
+    "善光寺や松本城がある",
+    "県庁所在地は長野市"
+   ],
+   "neighbors": [
+    "aichi",
+    "yamanashi",
+    "shizuoka",
+    "gifu",
+    "toyama",
+    "niigata"
+   ]
+  },
+  {
+   "id": "toyama",
+   "name": "富山県",
+   "aliases": [
+    "富山",
+    "Toyama"
+   ],
+   "capital": "富山市",
+   "hints": [
+    "北陸地方にあり日本海に面する",
+    "立山連峰など高い山々に囲まれる",
+    "高岡市などの都市があり、チューリップ栽培が盛ん",
+    "黒部ダムやホタルイカが有名",
+    "県庁所在地は富山市"
+   ],
+   "neighbors": [
+    "gifu",
+    "nagano",
+    "ishikawa",
+    "niigata"
+   ]
+  },
+  {
+   "id": "ishikawa",
+   "name": "石川県",
+   "aliases": [
+    "石川",
+    "Ishikawa"
+   ],
+   "capital": "Compact-free? No, 金沢市",
+   "hints": [
+    "日本海に面し半島部を持つ",
+    "伝統工芸や水産資源が豊か",
+    "能登半島と加賀地方に分かれる",
+    "兼六園や輪島塗が知られる",
+    "県庁所在地は金沢市"
+   ],
+   "neighbors": [
+    "gifu",
+    "toyama",
+    "fukui"
+   ]
+  },
+  {
+   "id": "fukui",
+   "name": "福井県",
+   "aliases": [
+    "福井",
+    "Fukui"
+   ],
+   "capital": "福井市",
+   "hints": [
+    "日本海に面し山林も多い",
+    "雪が多い地域を含む",
+    "嶺北と嶺南に分かれる",
+    "永平寺や東尋坊がある",
+    "県庁所在地は福井市"
+   ],
+   "neighbors": [
+    "gifu",
+    "ishikawa"
+   ]
+  },
+  {
+   "id": "niigata",
+   "name": "新潟県",
+   "aliases": [
+    "新潟",
+    "Niigata"
+   ],
+   "capital": "新潟市",
+   "hints": [
+    "日本海に面し海岸線が長い",
+    "豪雪地帯が多く米作りが盛ん",
+    "佐渡島を含む広大な県域を持つ",
+    "コシヒカリやスキー場が有名",
+    "県庁所在地は新潟市"
+   ],
+   "neighbors": [
+    "nagano",
+    "toyama"
+   ]
+  }
+ ]
+}

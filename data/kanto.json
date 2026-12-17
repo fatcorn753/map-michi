@@ -1,0 +1,160 @@
+{
+ "region": "kanto",
+ "label": "関東",
+ "kind": "prefecture",
+ "items": [
+  {
+   "id": "tochigi",
+   "name": "栃木県",
+   "aliases": [
+    "栃木",
+    "Tochigi",
+    "Tochigi Prefecture"
+   ],
+   "capital": "宇都宮市",
+   "hints": [
+    "関東地方の内陸部に位置する。",
+    "北部に山岳地帯が広がる。",
+    "温泉地が多く観光が盛ん。",
+    "餃子やいちごの生産が有名。",
+    "日光東照宮がある県。"
+   ],
+   "neighbors": [
+    "gunma",
+    "ibaraki",
+    "saitama"
+   ]
+  },
+  {
+   "id": "gunma",
+   "name": "群馬県",
+   "aliases": [
+    "群馬",
+    "Gunma",
+    "Gunma Prefecture"
+   ],
+   "capital": "前橋市",
+   "hints": [
+    "関東地方の北西部に位置する。",
+    "周囲を山々に囲まれている。",
+    "夏は暑く冬は乾燥した北風が吹く。",
+    "草津や伊香保などの温泉がある。",
+    "赤城山や富岡製糸場がある県。"
+   ],
+   "neighbors": [
+    "tochigi",
+    "saitama"
+   ]
+  },
+  {
+   "id": "ibaraki",
+   "name": "茨城県",
+   "aliases": [
+    "茨城",
+    "Ibaraki",
+    "Ibaraki Prefecture"
+   ],
+   "capital": "水戸市",
+   "hints": [
+    "関東地方の北東部に位置する。",
+    "東側は太平洋に面している。",
+    "農業が盛んで平地が多い。",
+    "筑波山や太平洋の海岸線がある。",
+    "水戸の偕楽園や納豆で知られる県。"
+   ],
+   "neighbors": [
+    "tochigi",
+    "chiba",
+    "saitama"
+   ]
+  },
+  {
+   "id": "chiba",
+   "name": "千葉県",
+   "aliases": [
+    "千葉",
+    "Chiba",
+    "Chiba Prefecture"
+   ],
+   "capital": "千葉市",
+   "hints": [
+    "関東地方の南東部に位置する。",
+    "三方を海に囲まれた半島がある。",
+    "落花生や梨などの農業が盛ん。",
+    "東京湾アクアラインで対岸と結ばれる。",
+    "成田国際空港がある県。"
+   ],
+   "neighbors": [
+    "ibaraki",
+    "saitama",
+    "tokyo"
+   ]
+  },
+  {
+   "id": "tokyo",
+   "name": "東京都",
+   "aliases": [
+    "東京",
+    "Tokyo",
+    "Tokyo Metropolis"
+   ],
+   "capital": "新宿区",
+   "hints": [
+    "関東地方の中央部に位置する。",
+    "南側は大きな湾や太平洋に面する。",
+    "多くの人口や企業が集まる。",
+    "複数の島しょ部も含まれる。",
+    "日本の首都機能が集まる地域。"
+   ],
+   "neighbors": [
+    "chiba",
+    "saitama",
+    "kanagawa"
+   ]
+  },
+  {
+   "id": "saitama",
+   "name": "埼玉県",
+   "aliases": [
+    "埼玉",
+    "Saitama",
+    "Saitama Prefecture"
+   ],
+   "capital": "さいたま市",
+   "hints": [
+    "関東地方の内陸部に位置する。",
+    "海を持たない県の一つである。",
+    "荒川や利根川など河川が多い。",
+    "鉄道網が発達し通勤圏が広い。",
+    "秩父地域や川越の蔵造りがある県。"
+   ],
+   "neighbors": [
+    "tochigi",
+    "gunma",
+    "ibaraki",
+    "chiba",
+    "tokyo"
+   ]
+  },
+  {
+   "id": "kanagawa",
+   "name": "神奈川県",
+   "aliases": [
+    "神奈川",
+    "Kanagawa",
+    "Kanagawa Prefecture"
+   ],
+   "capital": "横浜市",
+   "hints": [
+    "関東地方の南西部に位置する。",
+    "南東側は東京湾や相模湾に面する。",
+    "箱根や鎌倉など観光地が多い。",
+    "港湾都市として古くから発展した。",
+    "横浜や川崎などの都市がある県。"
+   ],
+   "neighbors": [
+    "tokyo"
+   ]
+  }
+ ]
+}

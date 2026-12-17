@@ -1,0 +1,88 @@
+:root {
+  /* 無彩色 + 一色。差し色は --accent だけで変えられる */
+  --bg: #fafafa;
+  --fg: #111;
+  --muted: #6b6b6b;
+  --line: #dcdcdc;
+  --accent: #2456d6;
+  --accent-fg: #fff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111;
+    --fg: #eee;
+    --muted: #9a9a9a;
+    --line: #2c2c2c;
+    --accent: #7ea2ff;
+    --accent-fg: #0b1020;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.7 system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif;
+}
+main { max-width: 640px; margin: 0 auto; padding: 20px 16px 48px; }
+h1 { margin: 0; font-size: 1.5rem; }
+.sub { margin: 2px 0 16px; color: var(--muted); font-size: .9rem; }
+
+button {
+  font: inherit;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: var(--accent-fg);
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+button:disabled { opacity: .35; cursor: default; }
+button.ghost { background: transparent; color: var(--fg); border-color: var(--line); }
+button.small { font-size: .8rem; padding: 4px 10px; }
+
+#regions { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+#regions button { background: transparent; color: var(--fg); border-color: var(--line); }
+#regions button[aria-pressed="true"] { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+
+.status { display: flex; justify-content: space-between; color: var(--muted); font-size: .9rem; }
+h2 { margin: 8px 0; font-size: 1.15rem; }
+
+#hints { margin: 0 0 16px; padding-left: 1.6em; }
+#hints li { margin: 6px 0; animation: show .25s ease; }
+@keyframes show { from { opacity: 0; transform: translateY(4px); } }
+
+#answer { display: flex; flex-wrap: wrap; gap: 8px; }
+#answer button { background: transparent; color: var(--fg); border-color: var(--line); }
+#answer button:not(:disabled):hover { border-color: var(--accent); }
+#answer button.correct { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); opacity: 1; }
+#answer .free { display: flex; gap: 8px; width: 100%; }
+#answer .free input {
+  flex: 1; font: inherit; padding: 8px 10px; border-radius: 8px;
+  border: 1px solid var(--line); background: transparent; color: var(--fg);
+}
+
+#feedback { min-height: 1.7em; margin: 12px 0 4px; }
+/* 色に頼らず、正解は差し色、不正解は記号と淡色で区別する */
+#feedback.ok { color: var(--accent); font-weight: 600; }
+#feedback.ng { color: var(--muted); }
+#feedback.ng::before { content: "✕ "; }
+#feedback .detail { display: block; color: var(--fg); font-size: .9rem; margin-top: 4px; }
+
+.actions { display: flex; gap: 8px; margin-top: 12px; }
+footer { margin-top: 40px; }
+
+/* 地図。色は変数だけを使い、差し色は正解にだけ使う */
+#mapbox { margin: 0 0 16px; }
+#map { display: block; width: 100%; max-height: 52vh; }
+#map .shape { fill: var(--line); stroke: var(--bg); stroke-width: 1; vector-effect: non-scaling-stroke; cursor: pointer; outline: none; }
+#map .shape:hover, #map .shape:focus-visible { fill: var(--muted); }
+#map .shape.wrong { fill: var(--muted); opacity: .45; }
+#map .shape.correct { fill: var(--accent); opacity: 1; }
+#map.locked .shape { cursor: default; }
+#map.locked .shape:not(.correct):not(.wrong):hover { fill: var(--line); }
+
+.credit { margin: 12px 0 0; color: var(--muted); font-size: .75rem; }
+
+#regions .group { flex-basis: 100%; margin-top: 4px; color: var(--muted); font-size: .8rem; }
+#regions .group:first-child { margin-top: 0; }

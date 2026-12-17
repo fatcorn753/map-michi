@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>地図のみち</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>地図のみち</h1>
+    <p class="sub">ヒントから場所や国を当てて、地図を覚える</p>
+  </header>
+
+  <nav id="regions" aria-label="範囲"></nav>
+
+  <section id="quiz" hidden>
+    <div class="status">
+      <span id="progress"></span>
+      <span id="score"></span>
+    </div>
+
+    <h2 id="qtitle">これはどこ?</h2>
+    <ol id="hints"></ol>
+
+    <div id="mapbox" hidden>
+      <svg id="map" role="group" aria-label="地図(クリックで回答)" xmlns="http://www.w3.org/2000/svg"></svg>
+    </div>
+
+    <div id="answer"></div>
+    <p id="feedback" role="status"></p>
+
+    <div class="actions">
+      <button id="giveup" type="button" class="ghost">分からない</button>
+      <button id="next" type="button" hidden>次の問題</button>
+    </div>
+  </section>
+
+  <section id="empty" hidden>
+    <p>この範囲は準備中です。</p>
+  </section>
+
+  <footer>
+    <button id="reset" type="button" class="ghost small">この範囲の記録を消す</button>
+    <p class="credit">地図の出典: 地球地図日本(国土地理院)を dataofjapan/land が変換したもの、Natural Earth(パブリックドメイン)</p>
+  </footer>
+</main>
+
+<script src="data/data.js"></script>
+<script src="data/maps.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

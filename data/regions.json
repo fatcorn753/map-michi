@@ -1,0 +1,538 @@
+[
+ {
+  "id": "kanto",
+  "label": "関東",
+  "group": "日本",
+  "kind": "prefecture",
+  "source": "japan",
+  "japan_ids": {
+   "8": "ibaraki",
+   "9": "tochigi",
+   "10": "gunma",
+   "11": "saitama",
+   "12": "chiba",
+   "13": "tokyo",
+   "14": "kanagawa"
+  },
+  "box": [
+   138.3,
+   141.0,
+   34.8,
+   37.2
+  ]
+ },
+ {
+  "id": "tohoku",
+  "label": "北海道・東北",
+  "group": "日本",
+  "kind": "prefecture",
+  "source": "japan",
+  "japan_ids": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "box": [
+   139.0,
+   146.0,
+   37.0,
+   45.6
+  ]
+ },
+ {
+  "id": "chubu",
+  "label": "中部",
+  "group": "日本",
+  "kind": "prefecture",
+  "source": "japan",
+  "japan_ids": [
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "box": [
+   135.4,
+   140.1,
+   34.5,
+   38.6
+  ]
+ },
+ {
+  "id": "kinki",
+  "label": "近畿",
+  "group": "日本",
+  "kind": "prefecture",
+  "source": "japan",
+  "japan_ids": [
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30
+  ],
+  "box": [
+   134.0,
+   137.0,
+   33.4,
+   35.9
+  ]
+ },
+ {
+  "id": "chugoku-shikoku",
+  "label": "中国・四国",
+  "group": "日本",
+  "kind": "prefecture",
+  "source": "japan",
+  "japan_ids": [
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39
+  ],
+  "box": [
+   130.7,
+   135.0,
+   32.6,
+   36.5
+  ]
+ },
+ {
+  "id": "kyushu-okinawa",
+  "label": "九州・沖縄",
+  "group": "日本",
+  "kind": "prefecture",
+  "source": "japan",
+  "japan_ids": [
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47
+  ],
+  "box": [
+   122.8,
+   132.0,
+   24.0,
+   34.8
+  ]
+ },
+ {
+  "id": "europe",
+  "label": "ヨーロッパ",
+  "group": "世界",
+  "kind": "country",
+  "source": "world",
+  "continents": [
+   "Europe"
+  ],
+  "box": [
+   -25.0,
+   50.0,
+   34.0,
+   72.0
+  ],
+  "quiz_exclude": [
+   "ald",
+   "fro",
+   "ggy",
+   "imn",
+   "jey"
+  ]
+ },
+ {
+  "id": "eurasia",
+  "label": "ユーラシア大陸",
+  "group": "世界",
+  "kind": "country",
+  "source": "world",
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "box": [
+   -25.0,
+   180.0,
+   -11.0,
+   78.0
+  ],
+  "min_area": 1.0,
+  "antimeridian": true,
+  "quiz_exclude": [
+   "ald",
+   "fro",
+   "ggy",
+   "imn",
+   "jey",
+   "cyn",
+   "hkg",
+   "ioa",
+   "kas"
+  ]
+ },
+ {
+  "id": "middle-east",
+  "label": "中東",
+  "group": "世界",
+  "kind": "country",
+  "source": "world",
+  "ids": [
+   "tur",
+   "cyp",
+   "syr",
+   "lbn",
+   "isr",
+   "psx",
+   "jor",
+   "irq",
+   "irn",
+   "kwt",
+   "sau",
+   "bhr",
+   "qat",
+   "are",
+   "omn",
+   "yem",
+   "egy"
+  ],
+  "box": [
+   24.0,
+   64.0,
+   11.0,
+   43.0
+  ]
+ },
+ {
+  "id": "east-asia",
+  "label": "東アジア",
+  "group": "世界",
+  "kind": "country",
+  "source": "world",
+  "ids": [
+   "chn",
+   "jpn",
+   "kor",
+   "prk",
+   "twn",
+   "mng"
+  ],
+  "box": [
+   73,
+   146,
+   18,
+   54
+  ]
+ },
+ {
+  "id": "southeast-asia",
+  "label": "東南アジア",
+  "group": "世界",
+  "kind": "country",
+  "source": "world",
+  "ids": [
+   "mmr",
+   "tha",
+   "lao",
+   "khm",
+   "vnm",
+   "mys",
+   "sgp",
+   "idn",
+   "brn",
+   "phl",
+   "tls"
+  ],
+  "box": [
+   92,
+   141,
+   -11,
+   29
+  ]
+ },
+ {
+  "id": "south-asia",
+  "label": "南アジア",
+  "group": "世界",
+  "kind": "country",
+  "source": "world",
+  "ids": [
+   "afg",
+   "pak",
+   "ind",
+   "npl",
+   "btn",
+   "bgd",
+   "lka",
+   "mdv"
+  ],
+  "box": [
+   60,
+   98,
+   -1,
+   38
+  ]
+ },
+ {
+  "id": "central-asia",
+  "label": "中央アジア・コーカサス",
+  "group": "世界",
+  "kind": "country",
+  "source": "world",
+  "ids": [
+   "kaz",
+   "uzb",
+   "tkm",
+   "kgz",
+   "tjk",
+   "geo",
+   "arm",
+   "aze"
+  ],
+  "box": [
+   40,
+   88,
+   35,
+   56
+  ]
+ },
+ {
+  "id": "north-africa",
+  "label": "北アフリカ",
+  "group": "世界",
+  "kind": "country",
+  "source": "world",
+  "ids": [
+   "mar",
+   "dza",
+   "tun",
+   "lby",
+   "egy",
+   "sdn"
+  ],
+  "box": [
+   -18,
+   38,
+   8,
+   38
+  ]
+ },
+ {
+  "id": "west-africa",
+  "label": "西アフリカ",
+  "group": "世界",
+  "kind": "country",
+  "source": "world",
+  "ids": [
+   "mrt",
+   "mli",
+   "ner",
+   "sen",
+   "gmb",
+   "gnb",
+   "gin",
+   "sle",
+   "lbr",
+   "civ",
+   "gha",
+   "tgo",
+   "ben",
+   "bfa",
+   "nga",
+   "cpv"
+  ],
+  "box": [
+   -26,
+   16,
+   4,
+   28
+  ]
+ },
+ {
+  "id": "central-africa",
+  "label": "中部アフリカ",
+  "group": "世界",
+  "kind": "country",
+  "source": "world",
+  "ids": [
+   "tcd",
+   "cmr",
+   "caf",
+   "gnq",
+   "gab",
+   "cog",
+   "cod",
+   "stp"
+  ],
+  "box": [
+   5,
+   32,
+   -14,
+   24
+  ]
+ },
+ {
+  "id": "east-africa",
+  "label": "東アフリカ",
+  "group": "世界",
+  "kind": "country",
+  "source": "world",
+  "ids": [
+   "eth",
+   "eri",
+   "dji",
+   "som",
+   "ken",
+   "uga",
+   "tza",
+   "rwa",
+   "bdi",
+   "sds"
+  ],
+  "box": [
+   22,
+   52,
+   -12,
+   18
+  ]
+ },
+ {
+  "id": "south-africa",
+  "label": "南部アフリカ",
+  "group": "世界",
+  "kind": "country",
+  "source": "world",
+  "ids": [
+   "zaf",
+   "nam",
+   "bwa",
+   "lso",
+   "swz",
+   "zwe",
+   "zmb",
+   "mwi",
+   "moz",
+   "mdg",
+   "ago"
+  ],
+  "box": [
+   8,
+   51,
+   -35,
+   -4
+  ]
+ },
+ {
+  "id": "north-america",
+  "label": "北米・中米・カリブ",
+  "group": "世界",
+  "kind": "country",
+  "source": "world",
+  "ids": [
+   "can",
+   "usa",
+   "mex",
+   "gtm",
+   "blz",
+   "slv",
+   "hnd",
+   "nic",
+   "cri",
+   "pan",
+   "cub",
+   "jam",
+   "hti",
+   "dom",
+   "bhs",
+   "brb",
+   "tto",
+   "atg",
+   "dma",
+   "lca",
+   "vct",
+   "grd",
+   "kna"
+  ],
+  "box": [
+   -170,
+   -52,
+   5,
+   72
+  ]
+ },
+ {
+  "id": "south-america",
+  "label": "南米",
+  "group": "世界",
+  "kind": "country",
+  "source": "world",
+  "ids": [
+   "col",
+   "ven",
+   "guy",
+   "sur",
+   "ecu",
+   "per",
+   "bra",
+   "bol",
+   "pry",
+   "ury",
+   "arg",
+   "chl"
+  ],
+  "box": [
+   -82,
+   -34,
+   -56,
+   13
+  ]
+ },
+ {
+  "id": "oceania",
+  "label": "オセアニア",
+  "group": "世界",
+  "kind": "country",
+  "source": "world",
+  "ids": [
+   "aus",
+   "nzl",
+   "png",
+   "fji",
+   "slb",
+   "vut",
+   "wsm",
+   "ton",
+   "tuv",
+   "kir",
+   "nru",
+   "mhl",
+   "fsm",
+   "plw"
+  ],
+  "box": [
+   110,
+   190,
+   -48,
+   15
+  ],
+  "antimeridian": true
+ }
+]
